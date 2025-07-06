@@ -1,6 +1,3 @@
-### Welcome to the Miku Plushies Mod Wiki
-***
-currently we have these pages available:
-
-[Crafting Recipes](https://github.com/4nyNoob/miku-plushie-mod/wiki/Crafting-Recipes)
+Welcome to the Miku Plushies Mod wiki, currently we have these pages available:
+- [Crafting Recipes](https://github.com/4nyNoob/miku-plushie-mod/wiki/Crafting-Recipes)
 
