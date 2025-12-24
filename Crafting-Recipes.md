@@ -1,3 +1,12 @@
+
+# Items
+| Block | Recipe |
+|---|---|
+| <center>**Little Straw** <br/> ![](assets/item/canudinho.png)<br/></center> | ![](assets/recipes/miku-plushie_canudinho.png) |
+| <center>**Baguette** <br/> ![](assets/item/baguette.png)<br/></center> | ![](assets/recipes/miku-plushie_baguette.png) |
+| <center>**Neru's Phone** <br/> ![](assets/item/akita_neru_phone.png)<br/></center> | ![](assets/recipes/miku-plushie_akita_neru_phone.png) |
+| <center>**Vocaloid Heart** <br/> ![](assets/item/vocaloid_heart.png)<br/></center> | ![](assets/recipes/miku-plushie_vocaloid_heart.png) |
+# Plushies
 | Block | Recipe |
 |---|---|
 | <center>**Hatsune Miku** <br/> ![](assets/blocks/miku_plush.png)<br/>Design By: [@keigarou](https://x.com/keigarou)</center> | ![](assets/recipes/miku-plushie_miku_plush.png) |
@@ -70,7 +79,6 @@
 | <center>**Rolling Girl Miku** <br/> ![](assets/blocks/miku_plush_rolling_girl.png)<br/>Design By: [Minakata Laboratory](https://x.com/minakata_lab)</center> | ![](assets/recipes/miku-plushie_miku_plush_rolling_girl.png) |
 | <center>**Deep Sea Girl Miku** <br/> ![](assets/blocks/miku_plush_deep_sea_girl.png)<br/>Design By: [@haruyo_](https://x.com/haruyo_)</center> | ![](assets/recipes/miku-plushie_miku_plush_deep_sea_girl.png) |
 | <center>**Lucario Z Miku** <br/> ![](assets/blocks/miku_plush_lucario_z.png)<br/>Design By: [@kaatokunart.bsky.social](https://kaatokunart.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_lucario_z.png) |
-
 </details>
 
 | Block | Recipe |
@@ -93,7 +101,6 @@
 | <center>**Lobster Teto** <br/> ![](assets/blocks/teto_plush_lobster.png)<br/>Design By: [skadikaos](https://skadikaos.tumblr.com)</center> | ![](assets/recipes/miku-plushie_teto_plush_lobster.png) |
 | <center>**SynthV Teto** <br/> ![](assets/blocks/teto_plush_synthv.png)<br/>Design By: [@sakauchi0](https://x.com/sakauchi0)</center> | ![](assets/recipes/miku-plushie_teto_plush_synthv.png) |
 | <center>**Spoken For Teto** <br/> ![](assets/blocks/teto_plush_spoken_for.png)<br/>Design By: [@hoshizoralone.bsky.social](https://hoshizoralone.bsky.social)</center> | ![](assets/recipes/miku-plushie_teto_plush_spoken_for.png) |
-
 </details>
 
 | Block | Recipe |
@@ -107,7 +114,6 @@
 | Block | Recipe |
 |---|---|
 | <center>**Tails Neru** <br/> ![](assets/blocks/akita_neru_plush_tails.png)<br/>Design By: [@4ny.bsky.social](https://@4ny.bsky.social)</center> | ![](assets/recipes/miku-plushie_akita_neru_plush_tails.png) |
-
 </details>
 
 | Block | Recipe |
@@ -125,7 +131,6 @@
 |---|---|
 | <center>**Meiko V3** <br/> ![](assets/blocks/meiko_plush_v3.png)<br/>Design By: [@iximaxima](https://x.com/iximaxima)</center> | ![](assets/recipes/miku-plushie_meiko_plush_v3.png) |
 | <center>**Meiko V4** <br/> ![](assets/blocks/meiko_plush_v4.png)<br/>Design By: [@iximaxima](https://x.com/iximaxima)</center> | ![](assets/recipes/miku-plushie_meiko_plush_v4.png) |
-
 </details>
 
 | Block | Recipe |
@@ -140,5 +145,4 @@
 | <center>**Gumi V3** <br/> ![](assets/blocks/gumi_plush_v3.png)<br/>Design By: [@masyuuki](https://x.com/masyuuki)</center> | ![](assets/recipes/miku-plushie_gumi_plush_v3.png) |
 | <center>**Gumi V4** <br/> ![](assets/blocks/gumi_plush_v4.png)<br/>Design By: [@masyuuki](https://x.com/masyuuki)</center> | ![](assets/recipes/miku-plushie_gumi_plush_v4.png) |
 | <center>**Gumi V6** <br/> ![](assets/blocks/gumi_plush_v6.png)<br/>Design By: [@nounoknown](https://x.com/nounoknown)</center> | ![](assets/recipes/miku-plushie_gumi_plush_v6.png) |
-
 </details>

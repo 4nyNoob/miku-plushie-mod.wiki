@@ -40,7 +40,22 @@ credits_values = {
 
 # HELPER METHODS
 def plush_entry(name, block_id):
-    plush_line_table = f"| <center>**{name}** <br/> ![](assets/blocks/{block_id}.png)<br/>Design By: [{tooltip_values[block_id]}]({credits_values[block_id]})</center> | ![](assets/recipes/miku-plushie_{block_id}.png) |"
+    plush_line_table = (
+        f"| <center>**{name}** <br/> "
+        f"![](assets/blocks/{block_id}.png)<br/>"
+        f"Design By: [{tooltip_values[block_id]}]({credits_values[block_id]})</center> "
+        
+        f"| ![](assets/recipes/miku-plushie_{block_id}.png) |"
+    )
+    return plush_line_table
+
+def item_entry(item_entry, block_id):
+    plush_line_table = (
+        f"| <center>**{item_entry}** <br/> "
+        f"![](assets/item/{block_id}.png)<br/></center> "
+        
+        f"| ![](assets/recipes/miku-plushie_{block_id}.png) |"
+    )
     return plush_line_table
 
 def table_start():
@@ -50,14 +65,45 @@ def dropdown_start():
     return f"\n<details>\n<summary>{plush_name} Variants</summary>\n"
 
 def dropdown_end():
-    return "\n</details>\n"
+    return "</details>\n"
 
-output_lines = [table_start()]
+output_lines = [""]
+
+regular_items = {
+    key.replace("item.miku-plushie.","") : value
+    for key, value in block_data.items()
+    if key.__contains__("item")
+    if not key.__contains__("plush_")
+    if not key.__contains__("_pickaxe")
+    if not key.__contains__("tooltip")
+    if not key.__contains__("group")
+    # LEEK ISN'T A REGULAR ITEM
+    if not key.__contains__("leek")
+}
+
+output_lines.append("# Items")
+
+# WRITE REGULAR ITEMS
+for regular_item_index, (item_id, item_name) in enumerate(regular_items.items()):
+    entry = item_entry(item_name, item_id)
+
+    # START OF THE TABLE
+    if regular_item_index == 0:
+        output_lines.append(table_start())
+        output_lines.append(entry)
+
+    # REGULAR TABLE
+    else:
+        output_lines.append(entry)
+
+
+# WRITE PLUSHIES
+output_lines.append("# Plushies\n"+table_start())
 
 # PLUSH LOOP
 for plush_index, (plush_block_id, plush_name) in enumerate(plush_data.items()):
     variants = 0
-    print(plush_block_id)
+    #print(plush_block_id)
     variants_entries = []
 
     # VARIANT COUNT LOOP
@@ -72,7 +118,7 @@ for plush_index, (plush_block_id, plush_name) in enumerate(plush_data.items()):
 
                 # APPEND VARIANTS TO LIST IF ANY
                 if variants != 0:
-                    print(f" {variants} - {variant_block_id}")
+                    #print(f" {variants} - {variant_block_id}")
                     variants_entries.append(plush_entry(variant_name, variant_block_id))
 
     # WRITE PLUSH ENTRY LINE
