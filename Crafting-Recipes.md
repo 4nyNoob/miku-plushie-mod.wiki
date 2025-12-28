@@ -16,7 +16,7 @@
 
 | Block | Recipe |
 |---|---|
-| <center>**Brazilian Miku** <br/> ![](assets/blocks/miku_plush_br.png)<br/>Design By: [@4ny.bsky.social](https://@4ny.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_br.png) |
+| <center>**Brazilian Miku** <br/> ![](assets/blocks/miku_plush_br.png)<br/>Design By: [@erinartista.bsky.social](https://@erinartista.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_br.png) |
 | <center>**Bahia Miku** <br/> ![](assets/blocks/miku_plush_br_ba.png)<br/>Design By: [@taynfoxbadger.bsky.social](https://@taynfoxbadger.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_br_ba.png) |
 | <center>**Bikini Miku** <br/> ![](assets/blocks/miku_plush_bik.png)<br/>Design By: [@hfk8.bsky.social](https://@hfk8.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_bik.png) |
 | <center>**Beach Brazilian Miku** <br/> ![](assets/blocks/miku_plush_br_beach.png)<br/>Design By: [@teodortarik.bsky.social](https://@teodortarik.bsky.social)</center> | ![](assets/recipes/miku-plushie_miku_plush_br_beach.png) |
